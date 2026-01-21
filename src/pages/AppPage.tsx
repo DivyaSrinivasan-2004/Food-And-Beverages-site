@@ -59,11 +59,11 @@ const AppPage = () => {
                 Coming Soon
               </span>
               <h1 className="font-display text-5xl md:text-7xl font-bold mb-6">
-                LuxeLounge{" "}
+                FusionLounge{" "}
                 <span className="text-gradient-primary">App</span>
               </h1>
               <p className="text-xl text-foreground-secondary max-w-lg mb-10 leading-relaxed">
-                Your gateway to the complete LuxeLounge experience. 
+                Your gateway to the complete FusionLounge experience. 
                 Order, book, and unlock exclusive rewards — all from your phone.
               </p>
 
@@ -216,7 +216,7 @@ const AppPage = () => {
                 </p>
                 <div className="flex justify-center gap-4 flex-wrap">
                   <div className="px-6 py-3 rounded-xl bg-surface border border-border text-foreground-secondary">
-                    @LuxeLounge
+                    @FusionLounge
                   </div>
                 </div>
               </div>

@@ -142,11 +142,12 @@ const ExperiencePage = () => {
               <div className="max-w-4xl mx-auto text-center">
                 <h2 className="font-display text-4xl md:text-6xl font-bold mb-8">
                   This is{" "}
-                  <span className="text-gradient-gold">LuxeLounge</span>
+                  <span className="text-gradient-gold">FusionLounge</span>
                 </h2>
                 <p className="text-xl md:text-2xl text-foreground-secondary leading-relaxed">
-                  Where moments become memories. Where luxury is a way of life.
-                  Where every visit feels like coming home to something extraordinary.
+                  Three experiences. One space.
+Dine, game, and compete in a lounge built for social moments,
+premium entertainment, and unforgettable nights.
                 </p>
               </div>
             </SectionReveal>

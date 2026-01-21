@@ -44,9 +44,10 @@ export const Navigation = () => {
             <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
               <span className="text-primary-foreground font-display font-bold text-lg">L</span>
             </div>
-            <span className="font-display font-semibold text-xl tracking-tight">
-              Luxe<span className="text-gradient-primary">Lounge</span>
-            </span>
+            <span className="font-display text-lg font-semibold">
+  Fusion<span className="text-primary"> Lounge</span>
+</span>
+
           </Link>
 
           {/* Desktop Nav */}

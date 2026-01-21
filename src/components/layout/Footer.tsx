@@ -12,12 +12,14 @@ export const Footer = () => {
                 <span className="text-primary-foreground font-display font-bold text-lg">L</span>
               </div>
               <span className="font-display font-semibold text-xl tracking-tight">
-                Luxe<span className="text-gradient-primary">Lounge</span>
+                Fusion<span className="text-gradient-primary">Lounge</span>
               </span>
             </Link>
             <p className="text-foreground-secondary max-w-md leading-relaxed">
-              Premium dining, gaming, and entertainment destination. Experience luxury 
-              redefined through exceptional food, cutting-edge gaming, and elegant snooker.
+              Fusion Lounge is a premium destination for food, gaming,
+and snooker — designed for dining, play, and social
+experiences under one roof.
+
             </p>
           </div>
 
@@ -43,10 +45,10 @@ export const Footer = () => {
           {/* App */}
           <div>
             <h4 className="font-display font-semibold mb-6 text-sm uppercase tracking-wider text-foreground-muted">
-              Get the App
+              Mobile App
             </h4>
             <p className="text-foreground-secondary text-sm mb-4">
-              Coming soon on Play Store
+              Launching soon on Play Store
             </p>
             <div className="w-32 h-10 rounded-lg bg-surface border border-border flex items-center justify-center">
               <span className="text-xs text-foreground-muted">Coming Soon</span>
@@ -57,7 +59,7 @@ export const Footer = () => {
         {/* Bottom */}
         <div className="border-t border-border-subtle mt-12 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-foreground-muted">
-            © 2024 LuxeLounge. All rights reserved.
+            © 2026 Fusion Lounge. All rights reserved.
           </p>
           <div className="flex gap-6">
             {["Privacy", "Terms", "Contact"].map((item) => (

@@ -1,5 +1,5 @@
+import { X, Smartphone } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import { X, Smartphone, Download } from "lucide-react";
 
 interface AppDownloadModalProps {
   isOpen: boolean;
@@ -7,95 +7,66 @@ interface AppDownloadModalProps {
   action?: string;
 }
 
-export const AppDownloadModal = ({ isOpen, onClose, action = "This feature" }: AppDownloadModalProps) => {
+export function AppDownloadModal({
+  isOpen,
+  onClose,
+}: AppDownloadModalProps) {
   return (
     <AnimatePresence>
       {isOpen && (
-        <>
-          {/* Backdrop */}
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 0.3 }}
-            className="fixed inset-0 z-50 bg-background/80 backdrop-blur-md"
-            onClick={onClose}
-          />
-          
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+          className="fixed inset-0 z-50 flex items-end md:items-center justify-center bg-black/70 backdrop-blur-sm px-4"
+        >
           {/* Modal */}
           <motion.div
-            initial={{ opacity: 0, y: 100, scale: 0.95 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: 100, scale: 0.95 }}
-            transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-            className="fixed bottom-0 left-0 right-0 z-50 md:bottom-auto md:top-1/2 md:left-1/2 md:-translate-x-1/2 md:-translate-y-1/2 md:max-w-lg"
+            initial={{ y: 60, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            exit={{ y: 60, opacity: 0 }}
+            transition={{ duration: 0.4, ease: "easeOut" }}
+            className="relative w-full max-w-md rounded-2xl bg-[#17181D] p-8 text-center shadow-xl"
           >
-            <div className="bg-surface border border-border rounded-t-3xl md:rounded-3xl p-8 shadow-lg">
-              {/* Close Button */}
-              <button
-                onClick={onClose}
-                className="absolute top-6 right-6 w-10 h-10 rounded-full bg-muted hover:bg-surface-hover flex items-center justify-center transition-colors"
-              >
-                <X size={18} className="text-foreground-secondary" />
-              </button>
+            {/* Close Button (VISIBLE EVERYWHERE) */}
+            <button
+              onClick={onClose}
+              className="absolute right-4 top-4 rounded-full p-2 text-white/60 hover:text-white hover:bg-white/10 transition"
+            >
+              <X size={18} />
+            </button>
 
-              {/* Content */}
-              <div className="text-center pt-4">
-                {/* Icon */}
-                <motion.div
-                  initial={{ scale: 0 }}
-                  animate={{ scale: 1 }}
-                  transition={{ delay: 0.2, type: "spring", stiffness: 200 }}
-                  className="w-20 h-20 mx-auto mb-6 rounded-2xl bg-gradient-to-br from-primary/20 to-secondary/20 flex items-center justify-center"
-                >
-                  <Smartphone size={36} className="text-primary" />
-                </motion.div>
-
-                {/* Title */}
-                <h3 className="font-display text-2xl font-semibold mb-3">
-                  Available on Our App
-                </h3>
-
-                {/* Description */}
-                <p className="text-foreground-secondary leading-relaxed mb-8">
-                  {action} is available exclusively on our mobile app. 
-                  Download from Play Store to enjoy the complete LuxeLounge experience.
-                </p>
-
-                {/* Play Store Button */}
-                <div className="relative group">
-                  <button
-                    disabled
-                    className="w-full py-4 px-6 rounded-2xl bg-muted border border-border flex items-center justify-center gap-3 cursor-not-allowed opacity-70"
-                  >
-                    <Download size={20} className="text-foreground-secondary" />
-                    <span className="font-medium text-foreground-secondary">
-                      Google Play Store
-                    </span>
-                  </button>
-                  
-                  {/* Coming Soon Badge */}
-                  <motion.div
-                    initial={{ opacity: 0, y: 10 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.3 }}
-                    className="absolute -top-3 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-gradient-to-r from-primary to-secondary"
-                  >
-                    <span className="text-xs font-semibold text-primary-foreground">
-                      Coming Soon
-                    </span>
-                  </motion.div>
-                </div>
-
-                {/* Subtle hint */}
-                <p className="mt-6 text-sm text-foreground-muted">
-                  We're putting the finishing touches on our app
-                </p>
-              </div>
+            {/* Icon */}
+            <div className="mx-auto mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-primary/10 border border-primary/20">
+              <Smartphone className="text-primary" size={28} />
             </div>
+
+            {/* Title */}
+            <h3 className="text-xl font-semibold text-white mb-3">
+              Available on Our App
+            </h3>
+
+            {/* Description */}
+            <p className="text-sm text-white/60 leading-relaxed mb-8">
+              Ordering is available exclusively on our mobile app.
+              Download from Play Store to enjoy the complete Fusion Lounge experience.
+            </p>
+
+            {/* Play Store Button (VISIBLE EVERYWHERE) */}
+            <button
+              disabled
+              className="w-full rounded-xl bg-white/10 py-3 text-sm text-white/50 cursor-not-allowed mb-3"
+            >
+              Google Play Store
+            </button>
+
+            {/* Coming Soon Badge */}
+            <span className="inline-block rounded-full bg-primary/15 px-4 py-1 text-xs text-primary">
+              Coming Soon
+            </span>
           </motion.div>
-        </>
+        </motion.div>
       )}
     </AnimatePresence>
   );
-};
+}

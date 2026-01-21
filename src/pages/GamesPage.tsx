@@ -42,39 +42,46 @@ const GamesPage = () => {
           <div className="absolute inset-0 bg-gradient-to-r from-background via-background/90 to-background/60" />
         </div>
 
-        <div className="relative z-10 container mx-auto px-6 py-20">
-          <motion.div
-            initial={{ opacity: 0, y: 40 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            className="max-w-2xl"
-          >
-            <div className="flex items-center gap-3 mb-6">
-              <div className="w-12 h-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center">
-                <Gamepad2 size={24} className="text-primary" />
-              </div>
-              <span className="text-sm uppercase tracking-wider text-foreground-muted font-medium">
-                Next-Gen Gaming
-              </span>
-            </div>
-            <h1 className="font-display text-5xl md:text-7xl font-bold mb-6">
-              PlayStation 5{" "}
-              <span className="text-gradient-primary">Experience</span>
-            </h1>
-            <p className="text-xl text-foreground-secondary max-w-xl mb-8">
-              Immerse yourself in stunning 4K worlds. Premium gaming stations with 
-              the latest titles, designed for the ultimate player experience.
-            </p>
-            <PremiumButton onClick={() => setIsModalOpen(true)} size="lg">
-              Book Gaming Session
-            </PremiumButton>
-          </motion.div>
-        </div>
+       <div className="relative z-10 container mx-auto px-6 pt-20 flex justify-center">
+  <motion.div
+    initial={{ opacity: 0, y: 40 }}
+    animate={{ opacity: 1, y: 0 }}
+    transition={{ duration: 0.8 }}
+    className="max-w-3xl text-center"
+  >
+    <div className="flex items-center justify-center gap-3 mb-6">
+      <div className="w-12 h-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center">
+        <Gamepad2 size={24} className="text-primary" />
+      </div>
+      <span className="text-sm uppercase tracking-wider text-foreground-muted font-medium">
+        Next-Gen Gaming
+      </span>
+    </div>
+
+    <h1 className="font-display text-5xl md:text-7xl font-bold mb-6">
+      PlayStation 5{" "}
+      <span className="text-gradient-primary">Experience</span>
+    </h1>
+
+    <p className="mx-auto text-xl text-foreground-secondary max-w-xl mb-8">
+      Immerse yourself in stunning 4K worlds. Premium gaming stations with 
+      the latest titles, designed for the ultimate player experience.
+    </p>
+
+    <div className="flex justify-center">
+      <PremiumButton onClick={() => setIsModalOpen(true)} size="lg">
+        Book Gaming Session
+      </PremiumButton>
+    </div>
+  </motion.div>
+</div>
+
       </section>
 
       {/* Games Horizontal Scroll */}
       <section className="py-24">
-        <div className="container mx-auto px-6 mb-8">
+        <div className="container mx-auto px-6 pl-12 mb-8">
+
           <SectionReveal>
             <h2 className="font-display text-3xl md:text-4xl font-semibold mb-4">
               Featured Titles
@@ -100,11 +107,15 @@ const GamesPage = () => {
               className="flex-shrink-0 w-72 card-premium overflow-hidden group cursor-pointer"
               onClick={() => setIsModalOpen(true)}
             >
-              <div className="relative h-40 overflow-hidden bg-gradient-to-br from-primary/20 to-secondary/20">
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <Gamepad2 size={48} className="text-primary/50" />
-                </div>
-              </div>
+              <div className="relative h-40 overflow-hidden bg-gradient-to-b from-surface to-card">
+  <div className="absolute inset-0 flex flex-col items-center justify-center gap-3">
+    <Gamepad2 size={42} className="text-primary/60" />
+    <span className="text-xs uppercase tracking-widest text-foreground-muted">
+      Available
+    </span>
+  </div>
+</div>
+
               <div className="p-6">
                 <h3 className="font-display text-lg font-semibold mb-2">
                   {game.title}
@@ -190,24 +201,27 @@ const GamesPage = () => {
       </section>
 
       {/* CTA */}
-      <section className="py-24">
-        <div className="container mx-auto px-6">
-          <SectionReveal>
-            <div className="card-premium p-12 md:p-16 text-center">
-              <h2 className="font-display text-3xl md:text-4xl font-semibold mb-4">
-                Ready to Play?
-              </h2>
-              <p className="text-foreground-secondary mb-8 max-w-md mx-auto">
-                Book your gaming or snooker session through our app. 
-                Exclusive time slots and rewards await.
-              </p>
-              <PremiumButton size="lg" onClick={() => setIsModalOpen(true)}>
-                Book via App
-              </PremiumButton>
-            </div>
-          </SectionReveal>
-        </div>
-      </section>
+     <section className="py-24">
+  <div className="container mx-auto px-6">
+    <SectionReveal>
+      <div className="card-premium p-12 md:p-16 flex flex-col items-center text-center">
+        <h2 className="font-display text-3xl md:text-4xl font-semibold mb-4">
+          Ready to Play?
+        </h2>
+
+        <p className="text-foreground-secondary mb-8 max-w-md">
+          Book your gaming or snooker session through our app. 
+          Exclusive time slots and rewards await.
+        </p>
+
+        <PremiumButton size="lg" onClick={() => setIsModalOpen(true)}>
+          Book via App
+        </PremiumButton>
+      </div>
+    </SectionReveal>
+  </div>
+</section>
+
 
       <AppDownloadModal
         isOpen={isModalOpen}

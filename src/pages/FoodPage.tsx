@@ -9,6 +9,8 @@ import foodHero from "@/assets/food-experience.jpg";
 import cocktailsImage from "@/assets/cocktails.jpg";
 import dessertImage from "@/assets/dessert.jpg";
 
+
+
 const menuItems = [
   {
     id: 1,
@@ -77,13 +79,14 @@ const FoodPage = () => {
           <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-background/40" />
         </div>
 
-        <div className="relative z-10 container mx-auto px-6 pt-20">
-          <motion.div
-            initial={{ opacity: 0, y: 40 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            className="max-w-3xl"
-          >
+        <div className="relative z-10 container mx-auto px-6 pt-20 flex justify-center">
+  <motion.div
+    initial={{ opacity: 0, y: 40 }}
+    animate={{ opacity: 1, y: 0 }}
+    transition={{ duration: 0.8 }}
+    className="max-w-3xl text-center"
+  >
+
             <span className="inline-block px-4 py-2 rounded-full bg-accent-gold/10 border border-accent-gold/20 text-accent-gold text-sm font-medium mb-6">
               Culinary Excellence
             </span>

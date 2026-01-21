@@ -72,44 +72,48 @@ const Index = () => {
         </div>
 
         {/* Content */}
-        <div className="relative z-10 container mx-auto px-6 pt-24">
-          <div className="max-w-3xl">
+        <div className="relative z-10 container mx-auto px-6 pt-24 flex justify-center">
+  <div className="max-w-3xl text-center">
+
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.3 }}
             >
-              <span className="inline-block px-4 py-2 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm font-medium mb-6">
+              <span className="inline-flex items-center justify-center px-5 py-2 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs tracking-widest font-medium mb-6 mx-auto">
+
                 Premium Experience
               </span>
             </motion.div>
 
             <motion.h1
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.5 }}
-              className="font-display text-5xl md:text-7xl lg:text-8xl font-bold leading-[0.95] mb-6"
-            >
-              Where Luxury
-              <br />
-              <span className="text-gradient-primary">Meets Play</span>
-            </motion.h1>
+  initial={{ opacity: 0, y: 30 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.8, delay: 0.5 }}
+  className="font-display text-center text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6 max-w-5xl mx-auto"
+>
+  One Lounge,{" "}
+  <span className="text-gradient-primary block md:inline">
+    Three Experiences
+  </span>
+</motion.h1>
 
-            <motion.p
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.7 }}
-              className="text-xl md:text-2xl text-foreground-secondary max-w-xl mb-10 leading-relaxed"
-            >
-              Exceptional dining, next-gen gaming, and elegant snooker —
-              one extraordinary destination.
-            </motion.p>
+<motion.p
+  initial={{ opacity: 0, y: 30 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.8, delay: 0.7 }}
+  className="text-center text-base md:text-xl text-foreground-secondary max-w-2xl mx-auto mb-10 leading-relaxed"
+>
+  Order food, book gaming sessions, or reserve snooker tables — all seamlessly
+  through our mobile app.
+</motion.p>
+
 
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.9 }}
-              className="flex flex-wrap gap-4"
+              className="flex flex-wrap justify-center gap-4"
             >
               <PremiumButton
                 variant="primary"
@@ -155,9 +159,10 @@ const Index = () => {
                 <span className="text-gradient-gold">One destination.</span>
               </h2>
               <p className="text-lg md:text-xl text-foreground-secondary leading-relaxed">
-                LuxeLounge brings together the art of fine dining, the thrill of next-gen gaming,
-                and the sophistication of snooker into a singular experience designed for those
-                who appreciate the finer things.
+                Fusion Lounge brings together premium food & beverages, next-gen PS5 gaming,
+and professional snooker — all under one roof.
+Dine, play, and unwind in an experience designed to be seamless, social,
+and unforgettable.
               </p>
             </div>
           </SectionReveal>
@@ -227,28 +232,46 @@ const Index = () => {
 
       {/* CTA Section */}
       <section className="py-32 relative overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/5 to-transparent" />
-        <div className="container mx-auto px-6 relative z-10">
-          <SectionReveal>
-            <div className="max-w-3xl mx-auto text-center">
-              <h2 className="font-display text-3xl md:text-5xl font-semibold mb-6">
-                Ready for the experience?
-              </h2>
-              <p className="text-lg text-foreground-secondary mb-10">
-                Download our app to order, book tables, and unlock exclusive rewards.
-              </p>
-              <PremiumButton 
-                variant="primary" 
-                size="lg"
-                onClick={() => setIsModalOpen(true)}
-              >
-                Download the App
-                <ArrowRight size={18} />
-              </PremiumButton>
-            </div>
-          </SectionReveal>
+  {/* Soft Background Accent */}
+  <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/5 to-transparent" />
+
+  <div className="container mx-auto px-6 relative z-10">
+    <SectionReveal>
+      <div className="max-w-2xl mx-auto text-center rounded-3xl border border-white/10 bg-white/[0.02] px-10 py-16 backdrop-blur-sm">
+
+        {/* Title */}
+        <h2 className="font-display text-3xl md:text-5xl font-semibold mb-6">
+          Ready for the experience?
+        </h2>
+
+        {/* Subtitle */}
+        <p className="text-lg text-foreground-secondary mb-10 leading-relaxed">
+          Download our app to order, book tables, and unlock exclusive rewards —
+          all in one seamless experience.
+        </p>
+
+        {/* Button Group */}
+        <div className="flex flex-col items-center gap-4">
+          <PremiumButton
+            variant="primary"
+            size="lg"
+            onClick={() => setIsModalOpen(true)}
+          >
+            Download the App
+            <ArrowRight size={18} />
+          </PremiumButton>
+
+          {/* Micro Copy */}
+          <span className="text-xs uppercase tracking-widest text-foreground-muted">
+            Coming soon on Play Store
+          </span>
         </div>
-      </section>
+
+      </div>
+    </SectionReveal>
+  </div>
+</section>
+
 
       <AppDownloadModal 
         isOpen={isModalOpen} 
