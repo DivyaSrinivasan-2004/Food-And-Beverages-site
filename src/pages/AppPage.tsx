@@ -7,35 +7,36 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip
 const appFeatures = [
   {
     icon: Utensils,
-    title: "Order Food & Drinks",
-    description: "Browse our menu and place orders directly from your table",
+    title: "Order Food & Beverages",
+    description: "Explore the Dip & Dash menu and order directly from your table",
   },
   {
     icon: Gamepad2,
-    title: "Book Gaming Sessions",
-    description: "Reserve PS5 stations with your preferred time slots",
+    title: "Book PS5 Gaming",
+    description: "Reserve next-gen gaming sessions with flexible time slots",
   },
   {
     icon: Target,
-    title: "Reserve Snooker Tables",
-    description: "Secure your table for solo practice or group sessions",
+    title: "Snooker Reservations",
+    description: "Book professional snooker tables for solo or group play",
   },
   {
     icon: Gift,
-    title: "Exclusive Rewards",
-    description: "Earn points on every visit and unlock premium perks",
+    title: "Rewards & Offers",
+    description: "Earn points and unlock exclusive Kensei benefits",
   },
   {
     icon: Star,
     title: "VIP Access",
-    description: "Priority booking and exclusive member-only experiences",
+    description: "Priority booking and premium lounge experiences",
   },
   {
     icon: Bell,
-    title: "Real-time Updates",
-    description: "Get notified about new games, menu items, and events",
+    title: "Instant Updates",
+    description: "Get notified about new menu items, games, and events",
   },
 ];
+
 
 const AppPage = () => {
   return (
@@ -59,13 +60,16 @@ const AppPage = () => {
                 Coming Soon
               </span>
               <h1 className="font-display text-5xl md:text-7xl font-bold mb-6">
-                FusionLounge{" "}
-                <span className="text-gradient-primary">App</span>
-              </h1>
-              <p className="text-xl text-foreground-secondary max-w-lg mb-10 leading-relaxed">
-                Your gateway to the complete FusionLounge experience. 
-                Order, book, and unlock exclusive rewards — all from your phone.
-              </p>
+  Kensei{" "}
+  <span className="text-gradient-primary">App</span>
+</h1>
+
+<p className="text-xl text-foreground-secondary max-w-lg mb-10 leading-relaxed">
+  Your gateway to the complete Kensei experience.
+  Order food & beverages, book PS5 gaming and snooker sessions,
+  and unlock exclusive rewards — all from one app.
+</p>
+
 
               {/* Play Store Button */}
               <Tooltip>
@@ -127,7 +131,9 @@ const AppPage = () => {
                       <div className="flex items-center justify-between mb-8">
                         <div>
                           <p className="text-xs text-foreground-muted">Welcome back</p>
-                          <h3 className="font-display font-semibold">LuxeLounge</h3>
+                          <h3 className="font-display font-semibold">Kensei</h3>
+<p className="text-xs text-foreground-muted">Food • Gaming • Snooker</p>
+
                         </div>
                         <div className="w-10 h-10 rounded-full bg-surface" />
                       </div>
@@ -216,7 +222,7 @@ const AppPage = () => {
                 </p>
                 <div className="flex justify-center gap-4 flex-wrap">
                   <div className="px-6 py-3 rounded-xl bg-surface border border-border text-foreground-secondary">
-                    @FusionLounge
+                    @kensei
                   </div>
                 </div>
               </div>

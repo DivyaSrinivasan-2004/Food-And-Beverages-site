@@ -2,6 +2,10 @@ import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
+import homeLogo from "../../assets/home-logo.png";
+import foodLogo from "../../assets/food-logo.png";
+import gamingLogo from "../../assets/gaming-logo.png";
+
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -10,11 +14,34 @@ const navLinks = [
   { href: "/experience", label: "Experience" },
   { href: "/app", label: "Get App" },
 ];
+const logoConfig = {
+  "/": {
+    logo: homeLogo,
+    title: "Kensei",
+    subtitle: "Food & Beverages",
+  },
+  "/food": {
+    logo: foodLogo,
+    title: "",
+    subtitle: "",
+ 
+  },
+  "/games": {
+    logo: gamingLogo,
+    title: "",
+    subtitle: "",
+  },
+};
+
 
 export const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const location = useLocation();
+  const currentConfig =
+  logoConfig[location.pathname as keyof typeof logoConfig] ||
+  logoConfig["/"];
+
 
   useEffect(() => {
     const handleScroll = () => {
@@ -40,15 +67,30 @@ export const Navigation = () => {
       >
         <div className="container mx-auto px-6 flex items-center justify-between">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
-              <span className="text-primary-foreground font-display font-bold text-lg">L</span>
-            </div>
-            <span className="font-display text-lg font-semibold">
-  Fusion<span className="text-primary"> Lounge</span>
-</span>
+{/* Logo */}
+<Link to="/" className="flex items-center gap-4">
+  {/* Dynamic Logo */}
+  <img
+    src={currentConfig.logo}
+    alt={currentConfig.subtitle}
+    className={`transition-all duration-300 ${
+      isScrolled ? "h-14" : "h-20"
+    } w-auto object-contain`}
+  />
 
-          </Link>
+  {/* Dynamic Text */}
+  <div className="leading-tight">
+    <div className="font-display font-semibold text-lg md:text-xl text-white">
+      {currentConfig.title}
+    </div>
+    <div className="text-sm md:text-base text-primary tracking-wide">
+      {currentConfig.subtitle}
+    </div>
+  </div>
+</Link>
+
+
+
 
           {/* Desktop Nav */}
           <div className="hidden md:flex items-center gap-1">

@@ -12,25 +12,29 @@ const experiences = [
   {
     id: 1,
     title: "Indulge",
-    subtitle: "Culinary Artistry",
-    description: "Where every bite tells a story of passion and perfection.",
+    subtitle: "Dip & Dash Culinary Craft",
+    description:
+      "Bold flavors, premium ingredients, and thoughtfully crafted dishes. Dip & Dash brings modern dining to life — where every bite is designed to be memorable.",
     image: foodImage,
   },
   {
     id: 2,
     title: "Immerse",
     subtitle: "Next-Gen Gaming",
-    description: "Lose yourself in worlds of wonder and adventure.",
+    description:
+      "High-performance PlayStation 5 gaming in an immersive environment. Designed for casual play, competitive sessions, and unforgettable gaming moments.",
     image: gamingImage,
   },
   {
     id: 3,
     title: "Compete",
-    subtitle: "Timeless Elegance",
-    description: "The art of precision meets refined competition.",
+    subtitle: "Precision Snooker",
+    description:
+      "Professional snooker tables in a refined atmosphere. A space where focus, skill, and competition come together with timeless elegance.",
     image: snookerImage,
   },
 ];
+
 
 const ExperiencePage = () => {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -142,7 +146,7 @@ const ExperiencePage = () => {
               <div className="max-w-4xl mx-auto text-center">
                 <h2 className="font-display text-4xl md:text-6xl font-bold mb-8">
                   This is{" "}
-                  <span className="text-gradient-gold">FusionLounge</span>
+                  <span className="text-gradient-gold">Kensei</span>
                 </h2>
                 <p className="text-xl md:text-2xl text-foreground-secondary leading-relaxed">
                   Three experiences. One space.

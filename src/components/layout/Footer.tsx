@@ -1,26 +1,74 @@
-import { Link } from "react-router-dom";
+
+import { Link, useLocation } from "react-router-dom";
+
+import homeLogo from "../../assets/home-logo.png";
+import foodLogo from "../../assets/food-logo.png";
+import gamingLogo from "../../assets/gaming-logo.png";
+
+const footerLogoConfig = {
+  "/": {
+    logo: homeLogo,
+    title: "Kensei",
+    subtitle: "Food & Beverages",
+    description: `
+Kensei is a modern lifestyle destination combining premium food,next-gen gaming, and professional snooker.Designed for people who value quality experiences under one roof.
+    `,
+  },
+
+  "/food": {
+    logo: foodLogo,
+    title: "Dip & Dash",
+    subtitle: "By Kensei Group",
+    description: `
+Dip & Dash is a contemporary food brand under the Kensei Group,focused on bold flavors, fresh ingredients, and elevated casual dining.Every plate is crafted for quality, taste, and consistency.
+    `,
+  },
+
+  "/games": {
+    logo: gamingLogo,
+    title: "Kensei Gaming",
+    subtitle: "Next-Gen Play",
+    description: `
+Kensei Gaming delivers immersive PlayStation 5 experiences with premium setups, competitive environments, and social play.Built for gamers who demand performance and atmosphere.
+    `,
+  },
+};
+
 
 export const Footer = () => {
+  
+  const location = useLocation();
+
+  const currentConfig =
+    footerLogoConfig[location.pathname as keyof typeof footerLogoConfig] ||
+    footerLogoConfig["/"];
+
   return (
     <footer className="border-t border-border-subtle bg-background">
       <div className="container mx-auto px-6 py-16">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12">
           {/* Brand */}
           <div className="md:col-span-2">
-            <Link to="/" className="flex items-center gap-3 mb-6">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
-                <span className="text-primary-foreground font-display font-bold text-lg">L</span>
-              </div>
-              <span className="font-display font-semibold text-xl tracking-tight">
-                Fusion<span className="text-gradient-primary">Lounge</span>
-              </span>
-            </Link>
-            <p className="text-foreground-secondary max-w-md leading-relaxed">
-              Fusion Lounge is a premium destination for food, gaming,
-and snooker — designed for dining, play, and social
-experiences under one roof.
+            <Link to="/" className="flex items-center gap-4 mb-6">
+  <img
+    src={currentConfig.logo}
+    alt={currentConfig.subtitle}
+    className="h-14 w-auto object-contain"
+  />
 
-            </p>
+  <div className="leading-tight">
+    <div className="font-display font-semibold text-lg text-white">
+      {currentConfig.title}
+    </div>
+    <div className="text-sm text-primary tracking-wide">
+      {currentConfig.subtitle}
+    </div>
+  </div>
+</Link>
+<p className="text-foreground-secondary max-w-md leading-relaxed whitespace-pre-line">
+  {currentConfig.description}
+</p>
+
           </div>
 
           {/* Quick Links */}
@@ -59,7 +107,7 @@ experiences under one roof.
         {/* Bottom */}
         <div className="border-t border-border-subtle mt-12 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-foreground-muted">
-            © 2026 Fusion Lounge. All rights reserved.
+            © 2026 Kensei. All rights reserved.
           </p>
           <div className="flex gap-6">
             {["Privacy", "Terms", "Contact"].map((item) => (

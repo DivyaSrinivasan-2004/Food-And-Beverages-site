@@ -10,6 +10,7 @@ import GamesPage from "./pages/GamesPage";
 import ExperiencePage from "./pages/ExperiencePage";
 import AppPage from "./pages/AppPage";
 import NotFound from "./pages/NotFound";
+import ScrollToTop from "@/components/layout/ScrollToTop";
 
 const queryClient = new QueryClient();
 
@@ -19,6 +20,8 @@ const App = () => (
       <Toaster />
       <Sonner />
       <BrowserRouter>
+       <ScrollToTop />
+  
         <AnimatePresence mode="wait">
           <Routes>
             <Route path="/" element={<Index />} />

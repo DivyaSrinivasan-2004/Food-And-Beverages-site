@@ -10,13 +10,80 @@ import gamingImage from "@/assets/gaming-ps5.jpg";
 import snookerImage from "@/assets/snooker-table.jpg";
 
 const ps5Games = [
-  { id: 1, title: "Gran Turismo 7", genre: "Racing", players: "1-2" },
-  { id: 2, title: "Spider-Man 2", genre: "Action", players: "1" },
-  { id: 3, title: "EA FC 24", genre: "Sports", players: "1-4" },
-  { id: 4, title: "God of War Ragnarök", genre: "Action", players: "1" },
-  { id: 5, title: "Call of Duty", genre: "FPS", players: "1-4" },
-  { id: 6, title: "Hogwarts Legacy", genre: "Adventure", players: "1" },
+  {
+    id: 1,
+    title: "EA Sports FC 24",
+    genre: "Sports",
+    players: "1–4",
+  },
+  {
+    id: 2,
+    title: "Call of Duty: Modern Warfare III",
+    genre: "FPS",
+    players: "1–4",
+  },
+  {
+    id: 3,
+    title: "Gran Turismo 7",
+    genre: "Racing",
+    players: "1–2",
+  },
+  {
+    id: 4,
+    title: "Marvel’s Spider-Man 2",
+    genre: "Action / Adventure",
+    players: "1",
+  },
+  {
+    id: 5,
+    title: "God of War Ragnarök",
+    genre: "Action / Story",
+    players: "1",
+  },
+  {
+    id: 6,
+    title: "Mortal Kombat 1",
+    genre: "Fighting",
+    players: "1–2",
+  },
+  {
+    id: 7,
+    title: "FIFA 23",
+    genre: "Sports",
+    players: "1–4",
+  },
+  {
+    id: 8,
+    title: "Tekken 8",
+    genre: "Fighting",
+    players: "1–2",
+  },
+  {
+    id: 9,
+    title: "NBA 2K24",
+    genre: "Sports",
+    players: "1–4",
+  },
+  {
+    id: 10,
+    title: "Hogwarts Legacy",
+    genre: "Adventure / RPG",
+    players: "1",
+  },
+  {
+    id: 11,
+    title: "Need for Speed Unbound",
+    genre: "Racing",
+    players: "1–2",
+  },
+  {
+    id: 12,
+    title: "GTA V (Enhanced)",
+    genre: "Action / Open World",
+    players: "1–4",
+  },
 ];
+
 
 const snookerFeatures = [
   { icon: Target, title: "Professional Tables", description: "Full-size tournament-grade tables" },
