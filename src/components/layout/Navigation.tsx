@@ -2,9 +2,9 @@ import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
-import homeLogo from "../../assets/home-logo.png";
-import foodLogo from "../../assets/food-logo.png";
-import gamingLogo from "../../assets/gaming-logo.png";
+import homeLogo from "../../assets/logo.png";
+import foodLogo from "../../assets/logo.png";
+import gamingLogo from "../../assets/logo.png";
 
 
 const navLinks = [
@@ -17,8 +17,8 @@ const navLinks = [
 const logoConfig = {
   "/": {
     logo: homeLogo,
-    title: "Kensei",
-    subtitle: "Food & Beverages",
+    title: "",
+    subtitle: "",
   },
   "/food": {
     logo: foodLogo,
