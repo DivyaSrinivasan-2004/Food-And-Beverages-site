@@ -1,9 +1,9 @@
 
 import { Link, useLocation } from "react-router-dom";
 
-import homeLogo from "../../assets/home-logo.png";
-import foodLogo from "../../assets/food-logo.png";
-import gamingLogo from "../../assets/gaming-logo.png";
+import homeLogo from "../../assets/logo.png";
+import foodLogo from "../../assets/logo.png";
+import gamingLogo from "../../assets/logo.png";
 
 const footerLogoConfig = {
   "/": {
